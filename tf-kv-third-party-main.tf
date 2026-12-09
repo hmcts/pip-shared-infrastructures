@@ -4,7 +4,7 @@ locals {
 }
 
 module "kv_third_party" {
-  source                   = "git@github.com:hmcts/cnp-module-key-vault?ref=DTSPO-31965/remove-jenkins-ptl-access"
+  source                   = "git@github.com:hmcts/cnp-module-key-vault?ref=master"
   name                     = local.third_party_key_vault_name
   product                  = var.product
   env                      = var.env

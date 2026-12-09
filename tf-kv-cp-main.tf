@@ -4,7 +4,7 @@ locals {
 }
 
 module "kv_cp" {
-  source                   = "git@github.com:hmcts/cnp-module-key-vault?ref=DTSPO-31965/remove-jenkins-ptl-access"
+  source                   = "git@github.com:hmcts/cnp-module-key-vault?ref=master"
   name                     = local.cp_key_vault_name
   product                  = "${var.product}-cp"
   env                      = var.env
