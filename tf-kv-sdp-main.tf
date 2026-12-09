@@ -3,7 +3,7 @@ locals {
 }
 
 module "kv_sdp" {
-  source                   = "git@github.com:hmcts/cnp-module-key-vault?ref=DTSPO-31965/remove-jenkins-ptl-access"
+  source                   = "git@github.com:hmcts/cnp-module-key-vault?ref=master"
   name                     = local.sdp_key_vault_name
   product                  = "${var.product}-sdp"
   env                      = var.env
